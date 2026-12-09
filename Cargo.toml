@@ -1,0 +1,10 @@
+[package]
+name = "rust_backend_learning"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "lesson2"
+path = "src/main2.rs"
+
+[dependencies]
